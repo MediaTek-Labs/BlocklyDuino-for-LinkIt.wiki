@@ -11,6 +11,10 @@
 - Programming Arduino with visually drag and drop code blocks.
 - Generate fully compatible Arduino source code for MediaTek's LinkIt boards.
 
+## Usage
+
+Please check out the **[Getting Started](https://github.com/MediaTek-Labs/BlockyDuino-for-LinkIt/wiki/Getting-Started)** section.
+
 ## License and Credits
 
-Please check out the [License and Credits](https://github.com/MediaTek-Labs/BlockyDuino-for-LinkIt/wiki/License-and-Credits) section.
+Please check out the **[License and Credits](https://github.com/MediaTek-Labs/BlockyDuino-for-LinkIt/wiki/License-and-Credits)** section.
