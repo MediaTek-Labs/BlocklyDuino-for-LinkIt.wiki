@@ -8,7 +8,7 @@
 - Open the **Extensions** page via **Chrome Settings** or via the URL `chrome://extensions/`.
 - Drag and drop the `offline-editor` folder within the extracted folder in the first step.
 - Remember to use the `Reload` option after you do `pull` from this repository.
-- You can now start the app from `chrome://apps/` or the Apps menu of Chrome.
+- You can now start the app from `chrome://apps/` or the Apps menu ![apps](https://raw.githubusercontent.com/MediaTek-Labs/BlockyDuino-for-LinkIt/master/_wiki/media/chrome_apps.png) of Chrome.
 
 #### Setup Arduino IDE
 
