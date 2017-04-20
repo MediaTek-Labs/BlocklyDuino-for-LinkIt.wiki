@@ -1,4 +1,4 @@
-# Welcome to LinkIt 7697 BlocklyDuino Editor wiki!
+# Welcome to LinkIt 7697 BlocklyDuino Editor Wiki!
 
 ## Overview
 
