@@ -23,6 +23,6 @@
 - Use the save button ![save button](https://raw.githubusercontent.com/MediaTek-Labs/BlockyDuino-for-LinkIt/master/_wiki/media/save_button.png) on the top-right of the editor, select a location to save the files.
 - Open the saved `.ino` file in the previous step with **Arduino IDE**. Upload the code to your LinkIt 7697 board **Arduino IDE** once you finished editing.
 
-# Make Your Own Blocks
+# Making Your Own Blocks
 
 Please refer to this [guide](https://hackmd.io/s/Hy9ivGMpx) (in Chinese) for more information.
