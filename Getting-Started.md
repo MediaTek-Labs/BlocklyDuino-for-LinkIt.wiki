@@ -1,14 +1,11 @@
 # Installation
 
-#### Setup Chrome App
+#### Setup BlocklyDuino Editor
 
-![Installation](https://raw.githubusercontent.com/MediaTek-Labs/BlockyDuino-for-LinkIt/master/_wiki/media/installation.png)
-
-- [Clone](https://github.com/MediaTek-Labs/BlockyDuino-for-LinkIt/archive/master.zip) this project to your local storage and extract it.
-- Open the **Extensions** page via **Chrome Settings** or via the URL `chrome://extensions/`.
-- Drag and drop the `offline-editor` folder within the extracted folder in the first step.
-- Remember to use the `Reload` option after you do `pull` from this repository.
-- You can now start the app from `chrome://apps/` or the Apps menu ![apps](https://raw.githubusercontent.com/MediaTek-Labs/BlockyDuino-for-LinkIt/master/_wiki/media/chrome_apps.png) of Chrome.
+Get the pre-compile binary from [here](https://github.com/MediaTek-Labs/BlocklyDuino-for-LinkIt/releases) and extract it.
+- For Windows: run `BlocklyDuino.exe`.
+- For Linux: run `BlocklyDuino`.
+- For macOS: run `BlocklyDuino.app`.
 
 #### Setup Arduino IDE
 
