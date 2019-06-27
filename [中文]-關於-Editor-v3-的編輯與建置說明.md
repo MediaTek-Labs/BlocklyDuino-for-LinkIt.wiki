@@ -1,6 +1,6 @@
 ## 背景說明
 
-在 V3 為了支援 COM port 與喚起 Arduino builder，我們必須依賴能 offline 執行的框架，所以 v3 不再是單純的 Browser app。同時，它的建置方法也有所改變
+在 V3 為了支援 COM port 與喚起 Arduino builder，我們必須依賴能 offline 執行的框架，所以 v3 不再是單純的 Browser app。同時，它的建置方法也有所改變，所以在此說明。
 
 ## 建置需要環境
 
