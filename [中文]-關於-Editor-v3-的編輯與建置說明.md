@@ -4,8 +4,8 @@
 
 ## 建置需要環境
 
-1. 網路連線。這是因為使用了線上的 closure compiler 來壓縮 Javascript 檔案大小
-2. Python。
+1. 網路連線，這是因為使用了線上的 closure compiler 來壓縮 Javascript 檔案大小
+2. Python
 
 ## 修改方法
 
